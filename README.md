@@ -393,7 +393,7 @@ A: With CRF 18, output files are typically 80-120% of the original size. You can
 
 - **Issues**: Report bugs on GitHub Issues
 - **Questions**: Open a GitHub Discussion
-- **Email**: your.email@example.com
+- **Email**: yusuf@seitrascale.com
 
 ## Acknowledgments 🙏
 
@@ -404,14 +404,14 @@ A: With CRF 18, output files are typically 80-120% of the original size. You can
 
 ## Changelog 📝
 
-### Version 1.1.0 (2024)
+### Version 1.1.0 (2025)
 - ✨ **Audio preservation** using FFmpeg
 - ✨ **High-quality encoding** with CRF 18
 - ✨ Automatic audio merging
 - ✨ Better quality output with H.264 encoding
 - ⚠️ FFmpeg now required for best results
 
-### Version 1.0.0 (2024)
+### Version 1.0.0 (2025)
 - Initial release
 - Region-based logo removal
 - Percentage and pixel coordinate support

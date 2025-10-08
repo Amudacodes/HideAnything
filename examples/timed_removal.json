@@ -1,0 +1,30 @@
+{
+  "regions": [
+    {
+      "x": "85%",
+      "y": "90%",
+      "w": "12%",
+      "h": "6%",
+      "start_frame": 500,
+      "end_frame": 7320
+    },
+    {
+      "x": "10%",
+      "y": "10%",
+      "w": "8%",
+      "h": "4%",
+      "start_frame": 0,
+      "end_frame": 200
+    },
+    {
+      "x": "50%",
+      "y": "50%",
+      "w": "10%",
+      "h": "5%",
+      "start_frame": 1000,
+      "end_frame": 2000
+    }
+  ],
+  "use_inpainting": false,
+  "blur_strength": 5
+}

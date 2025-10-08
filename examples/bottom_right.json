@@ -1,0 +1,12 @@
+{
+  "regions": [
+    {
+      "x": "85%",
+      "y": "90%",
+      "w": "12%",
+      "h": "6%"
+    }
+  ],
+  "use_inpainting": false,
+  "blur_strength": 5
+}
